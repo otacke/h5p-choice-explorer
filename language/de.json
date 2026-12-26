@@ -47,6 +47,7 @@
     },
     {
       "label": "Zielparameter",
+      "entity": "Parameter",
       "widgets": [
         {
           "label": "Vorgabe"
@@ -75,6 +76,7 @@
     },
     {
       "label": "Gewichtungen",
+      "entity": "Gewichtung",
       "description": "Lege für jeden Entscheidungsparameter fest, wie stark 1 Einheit des Entscheidungsparameters jeden der Zielparameter beeinflusst.",
       "field": {
         "label": "Entscheidung",
@@ -84,6 +86,7 @@
           },
           {
             "label": "Ziele",
+            "entity": "Ziel",
             "field": {
               "label": "Ziel",
               "fields": [

@@ -116,6 +116,7 @@
     "name": "targets",
     "label": "Target parameters",
     "type": "list",
+    "entity": "parameter",
     "widgets": [
       {
         "name": "VerticalTabs",
@@ -166,6 +167,7 @@
   {
     "name": "weights",
     "type": "list",
+    "entity": "weight",
     "label": "Weights",
     "description": "For each decision item, set how much 1 unit of the decision item affects each of the target items.",
     "widget": "choiceexplorerweights",
@@ -182,6 +184,7 @@
         {
           "name": "targets",
           "type": "list",
+          "entity": "target",
           "label": "Targets",
           "field": {
             "name": "target",

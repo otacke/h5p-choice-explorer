@@ -47,6 +47,7 @@
     },
     {
       "label": "Target parameters",
+      "entity": "parameter",
       "widgets": [
         {
           "label": "Default"
@@ -75,6 +76,7 @@
     },
     {
       "label": "Weights",
+      "entity": "weight",
       "description": "For each decision item, set how much 1 unit of the decision item affects each of the target items.",
       "field": {
         "label": "Decision",
@@ -84,6 +86,7 @@
           },
           {
             "label": "Targets",
+            "entity": "target",
             "field": {
               "label": "Target",
               "fields": [
